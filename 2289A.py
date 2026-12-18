@@ -1,0 +1,6 @@
+for _ in range(int(input())):
+    n = int(input())
+    if not n%2 and n%4:
+        print('no')
+    else:
+        print('yes')
